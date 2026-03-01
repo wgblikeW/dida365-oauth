@@ -1,0 +1,11 @@
+[project]
+name = "dida365-oauth"
+version = "0.1.0"
+description = "Dida365 OAuth2 Client"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31.0",
+]
+
+[project.scripts]
+dida365-oauth = "dida365_oauth.cli:main"
